@@ -1,0 +1,29 @@
+[project]
+name = "todo-console-app"
+version = "0.1.0"
+description = "A console-based todo application with CLI interface"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    # No external dependencies needed for basic functionality
+]
+
+[project.scripts]
+todo = "src.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0"
+]

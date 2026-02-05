@@ -1,55 +1,49 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: none → 1.0.0
+Modified principles: none (new constitution)
+Added sections: All sections
+Removed sections: none
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending
+- README.md ⚠ pending
+Follow-up TODOs: none
+-->
+
+# Evolution of Todo Hackathon Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development Only
+Every feature and implementation must begin with a detailed specification before any code is written. Manual coding without a prior spec is prohibited. Specifications must be iteratively refined until Claude Code can generate the correct implementation based on the spec alone.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clean Code Architecture
+Code must follow clean architecture principles with clear separation of concerns. Modules should have single responsibilities, be loosely coupled, and highly cohesive. Code should be readable, maintainable, and follow established Python best practices.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Testable Modular Design (NON-NEGOTIABLE)
+All code must be designed for testability from the outset. Modules must be independently testable with clear interfaces. Unit tests must cover all business logic. The TDD approach is encouraged where specifications lead to test creation before implementation.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. CLI-First UX Design
+The application must provide a comprehensive command-line interface as the primary user interaction method. All functionality should be accessible through well-designed CLI commands. The interface should be intuitive, consistent, and provide helpful error messages and usage guidance.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Iterative Spec Refinement
+Specifications must be continuously refined based on implementation feedback until Claude Code can generate the correct implementation. This includes clarifying requirements, adjusting constraints, and ensuring completeness of functional and non-functional requirements.
 
-### [PRINCIPLE_6_NAME]
+### VI. In-Memory Storage Focus
+The application must use in-memory storage only, with no external database dependencies. Data persistence is out of scope for this phase. The focus should be on core application logic and CLI functionality rather than storage mechanisms.
 
+## Technical Constraints
 
-[PRINCIPLE__DESCRIPTION]
+The application must be built using Python 3.13+ with the UV package manager. The application must be a console application only. The application must support full CRUD operations (Create, Read, Update, Delete) for todos plus a completion toggle feature. All code must be organized in a modular, maintainable structure.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All development must follow the Spec-Driven Development methodology using Claude Code and Spec-Kit Plus. Specifications must be created and refined before implementation. The development process should be iterative, with continuous refinement of specs based on implementation challenges and feedback. Code reviews must verify compliance with all constitution principles.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices for this project. All pull requests and code reviews must verify compliance with these principles. Any amendments to this constitution require explicit documentation, team approval, and a migration plan. The constitution serves as the authoritative guide for all development decisions.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-02-04 | **Last Amended**: 2026-02-04
